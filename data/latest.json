@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T03:12:47Z",
+  "generated_at_utc": "2026-12-05T12:20:41Z",
   "as_of_local_usd": null,
   "as_of_local_eur": null,
   "items": [
@@ -169,7 +169,7 @@
       "buy": 59.9,
       "sell": 61.95,
       "spread": 2.05,
-      "as_of_local": "20261204",
+      "as_of_local": "20261207",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
     },
@@ -179,7 +179,7 @@
       "buy": 64.8,
       "sell": 69.0,
       "spread": 4.2,
-      "as_of_local": "20261204",
+      "as_of_local": "20261207",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
     },
@@ -189,7 +189,7 @@
       "buy": 39.55,
       "sell": 44.0,
       "spread": 4.45,
-      "as_of_local": "20261204",
+      "as_of_local": "20261207",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
     },
@@ -199,7 +199,7 @@
       "buy": 68.0,
       "sell": 73.6,
       "spread": 5.6,
-      "as_of_local": "20261204",
+      "as_of_local": "20261207",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
     },
@@ -209,7 +209,7 @@
       "buy": 75.3,
       "sell": 80.9,
       "spread": 5.6,
-      "as_of_local": "20261204",
+      "as_of_local": "20261207",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
     }
