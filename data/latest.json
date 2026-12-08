@@ -1,44 +1,34 @@
 {
-  "generated_at_utc": "2026-12-08T07:46:54Z",
+  "generated_at_utc": "2026-12-08T19:53:59Z",
   "as_of_local_usd": null,
   "as_of_local_eur": null,
   "items": [
     {
-      "bank": "Bonanza Banco",
-      "currency": "USD",
-      "buy": 60.25,
-      "sell": 61.9,
-      "spread": 1.65,
-      "as_of_local": null,
-      "source": "https://www.infodolar.com.do/",
-      "logo_url": "https://www.infodolar.com.do/images/entidades/bonanza-banco-2x.png"
-    },
-    {
-      "bank": "Asociación La Nacional de Ahorros y Préstamos",
-      "currency": "USD",
-      "buy": 59.25,
-      "sell": 61.95,
-      "spread": 2.7,
-      "as_of_local": null,
-      "source": "https://www.infodolar.com.do/",
-      "logo_url": "https://www.infodolar.com.do/images/entidades/alnap-2x.png"
-    },
-    {
       "bank": "Asociación Duarte",
       "currency": "USD",
-      "buy": 59.25,
-      "sell": 61.95,
-      "spread": 2.7,
+      "buy": 59.7,
+      "sell": 62.05,
+      "spread": 2.35,
       "as_of_local": null,
       "source": "https://www.infodolar.com.do/",
       "logo_url": "https://www.infodolar.com.do/images/entidades/asociacion-duarte.svg"
     },
     {
+      "bank": "Bonanza Banco",
+      "currency": "USD",
+      "buy": 60.5,
+      "sell": 62.05,
+      "spread": 1.55,
+      "as_of_local": null,
+      "source": "https://www.infodolar.com.do/",
+      "logo_url": "https://www.infodolar.com.do/images/entidades/bonanza-banco-2x.png"
+    },
+    {
       "bank": "Asociación Cibao de Ahorros y Préstamos",
       "currency": "USD",
-      "buy": 59.8,
-      "sell": 62.05,
-      "spread": 2.25,
+      "buy": 60.0,
+      "sell": 62.15,
+      "spread": 2.15,
       "as_of_local": null,
       "source": "https://www.infodolar.com.do/",
       "logo_url": "https://www.infodolar.com.do/images/entidades/cibao.svg"
@@ -46,8 +36,8 @@
     {
       "bank": "Banco BHD",
       "currency": "USD",
-      "buy": 58.7,
-      "sell": 62.05,
+      "buy": 58.8,
+      "sell": 62.15,
       "spread": 3.35,
       "as_of_local": null,
       "source": "https://www.infodolar.com.do/",
@@ -56,8 +46,8 @@
     {
       "bank": "Banco Lafise",
       "currency": "USD",
-      "buy": 58.85,
-      "sell": 62.05,
+      "buy": 58.95,
+      "sell": 62.15,
       "spread": 3.2,
       "as_of_local": null,
       "source": "https://www.infodolar.com.do/",
@@ -66,22 +56,22 @@
     {
       "bank": "Banesco",
       "currency": "USD",
-      "buy": 58.7,
-      "sell": 62.05,
+      "buy": 58.8,
+      "sell": 62.15,
       "spread": 3.35,
       "as_of_local": null,
       "source": "https://www.infodolar.com.do/",
       "logo_url": "https://www.infodolar.com.do/images/entidades/banesco-2x.png"
     },
     {
-      "bank": "Banco Lafise",
-      "currency": "EUR",
-      "buy": 65.2,
-      "sell": 69.6,
-      "spread": 4.4,
+      "bank": "Asociación La Nacional de Ahorros y Préstamos",
+      "currency": "USD",
+      "buy": 60.15,
+      "sell": 62.15,
+      "spread": 2.0,
       "as_of_local": null,
-      "source": "https://www.infodolar.com.do/precio-euro.aspx",
-      "logo_url": "https://www.infodolar.com.do/images/entidades/banco-lafise-2x.png"
+      "source": "https://www.infodolar.com.do/",
+      "logo_url": "https://www.infodolar.com.do/images/entidades/alnap-2x.png"
     },
     {
       "bank": "Asociación Cibao de Ahorros y Préstamos",
@@ -92,6 +82,16 @@
       "as_of_local": null,
       "source": "https://www.infodolar.com.do/precio-euro.aspx",
       "logo_url": "https://www.infodolar.com.do/images/entidades/cibao.svg"
+    },
+    {
+      "bank": "Banco Lafise",
+      "currency": "EUR",
+      "buy": 65.45,
+      "sell": 69.85,
+      "spread": 4.4,
+      "as_of_local": null,
+      "source": "https://www.infodolar.com.do/precio-euro.aspx",
+      "logo_url": "https://www.infodolar.com.do/images/entidades/banco-lafise-2x.png"
     },
     {
       "bank": "Banco BHD",
@@ -166,10 +166,10 @@
     {
       "bank": "Banco Vimenca",
       "currency": "USD",
-      "buy": 60.05,
-      "sell": 62.05,
-      "spread": 2.0,
-      "as_of_local": "20261207",
+      "buy": 60.25,
+      "sell": 62.15,
+      "spread": 1.9,
+      "as_of_local": "20261208",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
     },
@@ -179,37 +179,37 @@
       "buy": 64.8,
       "sell": 69.0,
       "spread": 4.2,
-      "as_of_local": "20261207",
+      "as_of_local": "20261208",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
     },
     {
       "bank": "Banco Vimenca",
       "currency": "CAD",
-      "buy": 39.65,
+      "buy": 39.6,
       "sell": 44.0,
-      "spread": 4.35,
-      "as_of_local": "20261207",
+      "spread": 4.4,
+      "as_of_local": "20261208",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
     },
     {
       "bank": "Banco Vimenca",
       "currency": "CHF",
-      "buy": 68.0,
+      "buy": 67.8,
       "sell": 73.2,
-      "spread": 5.2,
-      "as_of_local": "20261207",
+      "spread": 5.4,
+      "as_of_local": "20261208",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
     },
     {
       "bank": "Banco Vimenca",
       "currency": "GBP",
-      "buy": 75.45,
+      "buy": 75.3,
       "sell": 80.9,
-      "spread": 5.45,
-      "as_of_local": "20261207",
+      "spread": 5.6,
+      "as_of_local": "20261208",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
     }
