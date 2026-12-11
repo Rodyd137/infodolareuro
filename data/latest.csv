@@ -1,10 +1,10 @@
 bank,currency,buy,sell,spread,as_of_local,source,logo_url
-Bonanza Banco,USD,61.0,62.25,1.25,,https://www.infodolar.com.do/,https://www.infodolar.com.do/images/entidades/bonanza-banco-2x.png
-Asociación Duarte,USD,60.15,62.25,2.1,,https://www.infodolar.com.do/,https://www.infodolar.com.do/images/entidades/asociacion-duarte.svg
 Asociación Cibao de Ahorros y Préstamos,USD,60.0,62.35,2.35,,https://www.infodolar.com.do/,https://www.infodolar.com.do/images/entidades/cibao.svg
 Banco BHD,USD,59.1,62.35,3.25,,https://www.infodolar.com.do/,https://www.infodolar.com.do/images/entidades/banco-bhd-2x.png
-Asociación La Nacional de Ahorros y Préstamos,USD,60.05,62.35,2.3,,https://www.infodolar.com.do/,https://www.infodolar.com.do/images/entidades/alnap-2x.png
+Bonanza Banco,USD,61.25,62.35,1.1,,https://www.infodolar.com.do/,https://www.infodolar.com.do/images/entidades/bonanza-banco-2x.png
 Banco Lafise,USD,59.15,62.35,3.2,,https://www.infodolar.com.do/,https://www.infodolar.com.do/images/entidades/banco-lafise-2x.png
+Asociación Duarte,USD,60.0,62.35,2.35,,https://www.infodolar.com.do/,https://www.infodolar.com.do/images/entidades/asociacion-duarte.svg
+Asociación La Nacional de Ahorros y Préstamos,USD,60.05,62.35,2.3,,https://www.infodolar.com.do/,https://www.infodolar.com.do/images/entidades/alnap-2x.png
 Banesco,USD,59.1,62.35,3.25,,https://www.infodolar.com.do/,https://www.infodolar.com.do/images/entidades/banesco-2x.png
 Banco Lafise,EUR,65.55,69.95,4.4,,https://www.infodolar.com.do/precio-euro.aspx,https://www.infodolar.com.do/images/entidades/banco-lafise-2x.png
 Asociación Cibao de Ahorros y Préstamos,EUR,64.5,70.0,5.5,,https://www.infodolar.com.do/precio-euro.aspx,https://www.infodolar.com.do/images/entidades/cibao.svg
@@ -15,8 +15,8 @@ Caribe Express,EUR,65.5,,,,https://caribeexpress.com.do/,https://caribeexpress.c
 Caribe Express,GBP,75.0,,,,https://caribeexpress.com.do/,https://caribeexpress.com.do/images/logotop.png
 Caribe Express,CHF,69.0,,,,https://caribeexpress.com.do/,https://caribeexpress.com.do/images/logotop.png
 Caribe Express,CAD,40.0,,,,https://caribeexpress.com.do/,https://caribeexpress.com.do/images/logotop.png
-Banco Vimenca,USD,60.25,62.25,2.0,20261210,https://www.bancovimenca.com/,https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png
-Banco Vimenca,EUR,64.8,69.0,4.2,20261210,https://www.bancovimenca.com/,https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png
-Banco Vimenca,CAD,39.6,44.0,4.4,20261210,https://www.bancovimenca.com/,https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png
-Banco Vimenca,CHF,67.8,73.2,5.4,20261210,https://www.bancovimenca.com/,https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png
-Banco Vimenca,GBP,75.5,80.9,5.4,20261210,https://www.bancovimenca.com/,https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png
+Banco Vimenca,USD,60.35,62.35,2.0,20261211,https://www.bancovimenca.com/,https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png
+Banco Vimenca,EUR,65.3,69.7,4.4,20261211,https://www.bancovimenca.com/,https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png
+Banco Vimenca,CAD,39.75,44.3,4.55,20261211,https://www.bancovimenca.com/,https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png
+Banco Vimenca,CHF,67.5,73.3,5.8,20261211,https://www.bancovimenca.com/,https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png
+Banco Vimenca,GBP,75.9,81.7,5.8,20261211,https://www.bancovimenca.com/,https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png
