@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T05:58:58Z",
+  "generated_at_utc": "2026-12-21T14:25:04Z",
   "as_of_local_usd": null,
   "as_of_local_eur": null,
   "items": [
@@ -24,14 +24,24 @@
       "logo_url": "https://www.infodolar.com.do/images/entidades/alnap-2x.png"
     },
     {
-      "bank": "Banco Lafise",
+      "bank": "Asociación Cibao de Ahorros y Préstamos",
       "currency": "USD",
-      "buy": 59.15,
-      "sell": 62.35,
-      "spread": 3.2,
+      "buy": 59.8,
+      "sell": 62.25,
+      "spread": 2.45,
       "as_of_local": null,
       "source": "https://www.infodolar.com.do/",
-      "logo_url": "https://www.infodolar.com.do/images/entidades/banco-lafise-2x.png"
+      "logo_url": "https://www.infodolar.com.do/images/entidades/cibao.svg"
+    },
+    {
+      "bank": "Banco BHD",
+      "currency": "USD",
+      "buy": 58.9,
+      "sell": 62.25,
+      "spread": 3.35,
+      "as_of_local": null,
+      "source": "https://www.infodolar.com.do/",
+      "logo_url": "https://www.infodolar.com.do/images/entidades/banco-bhd-2x.png"
     },
     {
       "bank": "Banesco",
@@ -45,13 +55,43 @@
     },
     {
       "bank": "Banco Lafise",
+      "currency": "USD",
+      "buy": 59.15,
+      "sell": 62.35,
+      "spread": 3.2,
+      "as_of_local": null,
+      "source": "https://www.infodolar.com.do/",
+      "logo_url": "https://www.infodolar.com.do/images/entidades/banco-lafise-2x.png"
+    },
+    {
+      "bank": "Banco Lafise",
       "currency": "EUR",
       "buy": 64.35,
-      "sell": 66.4,
-      "spread": 2.05,
+      "sell": 66.5,
+      "spread": 2.15,
       "as_of_local": null,
       "source": "https://www.infodolar.com.do/precio-euro.aspx",
       "logo_url": "https://www.infodolar.com.do/images/entidades/banco-lafise-2x.png"
+    },
+    {
+      "bank": "Banco BHD",
+      "currency": "EUR",
+      "buy": 63.5,
+      "sell": 69.0,
+      "spread": 5.5,
+      "as_of_local": null,
+      "source": "https://www.infodolar.com.do/precio-euro.aspx",
+      "logo_url": "https://www.infodolar.com.do/images/entidades/banco-bhd-2x.png"
+    },
+    {
+      "bank": "Asociación Cibao de Ahorros y Préstamos",
+      "currency": "EUR",
+      "buy": 64.5,
+      "sell": 69.9,
+      "spread": 5.4,
+      "as_of_local": null,
+      "source": "https://www.infodolar.com.do/precio-euro.aspx",
+      "logo_url": "https://www.infodolar.com.do/images/entidades/cibao.svg"
     },
     {
       "bank": "Banesco",
