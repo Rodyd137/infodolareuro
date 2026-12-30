@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T18:19:18Z",
+  "generated_at_utc": "2026-12-30T23:51:26Z",
   "as_of_local_usd": null,
   "as_of_local_eur": null,
   "items": [
@@ -34,16 +34,6 @@
       "logo_url": "https://www.infodolar.com.do/images/entidades/cibao.svg"
     },
     {
-      "bank": "Banesco",
-      "currency": "USD",
-      "buy": 58.8,
-      "sell": 62.15,
-      "spread": 3.35,
-      "as_of_local": null,
-      "source": "https://www.infodolar.com.do/",
-      "logo_url": "https://www.infodolar.com.do/images/entidades/banesco-2x.png"
-    },
-    {
       "bank": "Asociación La Nacional de Ahorros y Préstamos",
       "currency": "USD",
       "buy": 59.5,
@@ -52,6 +42,16 @@
       "as_of_local": null,
       "source": "https://www.infodolar.com.do/",
       "logo_url": "https://www.infodolar.com.do/images/entidades/alnap-2x.png"
+    },
+    {
+      "bank": "Banesco",
+      "currency": "USD",
+      "buy": 58.8,
+      "sell": 62.15,
+      "spread": 3.35,
+      "as_of_local": null,
+      "source": "https://www.infodolar.com.do/",
+      "logo_url": "https://www.infodolar.com.do/images/entidades/banesco-2x.png"
     },
     {
       "bank": "Banco Lafise",
@@ -67,8 +67,8 @@
       "bank": "Banco Lafise",
       "currency": "EUR",
       "buy": 64.35,
-      "sell": 68.75,
-      "spread": 4.4,
+      "sell": 66.8,
+      "spread": 2.45,
       "as_of_local": null,
       "source": "https://www.infodolar.com.do/precio-euro.aspx",
       "logo_url": "https://www.infodolar.com.do/images/entidades/banco-lafise-2x.png"
@@ -156,9 +156,9 @@
     {
       "bank": "Banco Vimenca",
       "currency": "USD",
-      "buy": 59.75,
-      "sell": 62.2,
-      "spread": 2.45,
+      "buy": 60.0,
+      "sell": 62.25,
+      "spread": 2.25,
       "as_of_local": "20261230",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
@@ -176,9 +176,9 @@
     {
       "bank": "Banco Vimenca",
       "currency": "CAD",
-      "buy": 39.4,
+      "buy": 39.3,
       "sell": 44.0,
-      "spread": 4.6,
+      "spread": 4.7,
       "as_of_local": "20261230",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
@@ -186,9 +186,9 @@
     {
       "bank": "Banco Vimenca",
       "currency": "CHF",
-      "buy": 66.8,
+      "buy": 66.7,
       "sell": 72.6,
-      "spread": 5.8,
+      "spread": 5.9,
       "as_of_local": "20261230",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
@@ -196,9 +196,9 @@
     {
       "bank": "Banco Vimenca",
       "currency": "GBP",
-      "buy": 74.5,
+      "buy": 74.1,
       "sell": 80.2,
-      "spread": 5.7,
+      "spread": 6.1,
       "as_of_local": "20261230",
       "source": "https://www.bancovimenca.com/",
       "logo_url": "https://grupovimenca.com.do/wp-content/uploads/2025/08/BancoVimencaIcon.png"
